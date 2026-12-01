@@ -1,0 +1,29 @@
+PAQUETE DE IMPLEMENTACION - GRAFOS
+
+Repositorio publico:
+https://github.com/MaurojR31/Actividad-Grafos-Estructuras-Datos
+
+Contenido:
+- src/Grafo.java
+- src/Recorridos.java
+- src/Dijkstra.java
+- src/Main.java
+- README.md
+- RESULTADOS.txt
+
+Para verificar localmente:
+1. Abrir una terminal en esta carpeta.
+2. Ejecutar: javac -d out src/*.java
+3. Ejecutar: java -cp out Main
+
+La actividad implementa tres modelos mediante listas de adyacencia:
+1. Red social no dirigida y sin pesos.
+2. Conexiones dirigidas entre ciudades y sin pesos.
+3. Rutas de envio dirigidas y ponderadas.
+
+Algoritmos de la guia del curso:
+- BFS: recorrido en anchura mediante cola FIFO.
+- DFS: recorrido en profundidad mediante recursion/pila.
+- Dijkstra: camino de menor costo, con pesos no negativos.
+
+Nota: Dijkstra no es un recorrido de visita equivalente a BFS o DFS; es un algoritmo de caminos minimos.
