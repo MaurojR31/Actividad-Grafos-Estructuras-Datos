@@ -1,0 +1,27 @@
+=== 1. RED SOCIAL (NO DIRIGIDO) ===
+Ana -> Luis, Marta
+Luis -> Ana, Juan, Sofia
+Marta -> Ana, Sofia
+Juan -> Luis, Pedro
+Sofia -> Luis, Marta, Pedro
+Pedro -> Juan, Sofia
+BFS desde Ana: [Ana, Luis, Marta, Juan, Sofia, Pedro]
+DFS desde Ana: [Ana, Luis, Juan, Pedro, Sofia, Marta]
+
+=== 2. CONEXIONES ENTRE CIUDADES (DIRIGIDO) ===
+Cali -> Palmira, Jamundi
+Palmira -> Buga
+Jamundi -> Buga
+Buga -> Buenaventura
+Buenaventura -> Palmira
+BFS desde Cali: [Cali, Palmira, Jamundi, Buga, Buenaventura]
+DFS desde Cali: [Cali, Palmira, Buga, Buenaventura, Jamundi]
+
+=== 3. RUTAS DE ENVIO (DIRIGIDO Y PONDERADO) ===
+Cali -> Palmira(35), Jamundi(20)
+Palmira -> Buga(25), Buenaventura(130)
+Jamundi -> Buga(40), Buenaventura(100)
+Buga -> Buenaventura(80)
+Buenaventura -> Palmira(150)
+Ruta de menor costo: [Cali, Jamundi, Buenaventura]
+Costo total: 120 miles de COP
